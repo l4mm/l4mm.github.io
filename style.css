@@ -15,8 +15,6 @@ nav {
   gap: 1rem;
   margin-bottom: 3rem;
 }
-nav a { text-decoration: none; }
-nav a:hover { text-decoration: underline; }
 nav a:first-child { margin-right: auto; }
 
 a { color: inherit; }
